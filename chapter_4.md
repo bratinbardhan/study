@@ -4,3 +4,6 @@
 
 ### Note 497
 - Reviewed concept and verified sample case.
+
+### Note 242
+- Reviewed concept and verified sample case.
