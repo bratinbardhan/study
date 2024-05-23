@@ -7,3 +7,6 @@
 
 ### Note 694
 - Reviewed concept and verified sample case.
+
+### Note 826
+- Reviewed concept and verified sample case.
