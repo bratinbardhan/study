@@ -7,3 +7,6 @@
 
 ### Note 512
 - Reviewed concept and verified sample case.
+
+### Note 360
+- Reviewed concept and verified sample case.
