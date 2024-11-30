@@ -13,3 +13,6 @@
 
 ### Note 399
 - Reviewed concept and verified sample case.
+
+### Note 770
+- Reviewed concept and verified sample case.
